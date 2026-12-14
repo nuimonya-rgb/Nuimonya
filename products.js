@@ -695,5 +695,23 @@ const products = [
       {"name": "Pink with Floral Pattern", "image": "Images/IMG_6491.webp"},
       {"name": "Emerald Green with Red Floral Pattern", "image": "Images/IMG_6490.webp"}
     ]
+     },
+  {
+    "id": "p53",
+    "name": "Glasses & Smartphone Case",
+    "price": 15,
+    "category": "Others",
+    "images": [
+      "Images/p53-main.jpg",
+      "Images/Four Handcrafted Floral Pouches.png"
+    ],
+    "description": "A versatile handmade case for glasses or smartphones, featuring a leather handle instead of a key hook. Practical and stylish for everyday use.",
+    "size": "Width 11 cm · Height 21 cm · Leather handle 24.5 cm",
+    "sizeGuide": {
+      "width": 11,
+      "height": 21,
+      "extra": ["Leather handle 24.5 cm"]
+    }
   }
 ];
+
