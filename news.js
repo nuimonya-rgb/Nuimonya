@@ -19,22 +19,14 @@ const news = [
     "body_ja": "2027年4月3日（土）・4日（日）、Thionville Marketに出展します。皆さまのお越しをお待ちしております！",
     "images": []
   },
-  {
-    "id": "bonsai-event-2026",
-    "date": "2026-10-14",
-    "label": "Event report · October 10–11, 2026",
-    "title_en": "Thank You for Visiting Us at the Bonsai Event!",
-    "title_ja": "盆栽イベントにお越しいただきありがとうございました！",
-    "body_en": "Thank you so much to everyone who visited the Nuimonya stand at the bonsai event on October 10 and 11, 2026, and to everyone who chose one of our handmade pieces. It was a joy to meet you and to share our Japanese fabric creations. We hope to see you again soon!",
-    "body_ja": "2026年10月10日・11日の盆栽イベントで、ぬいもん屋のブースにお越しいただいた皆さま、お買い上げいただいた皆さま、本当にありがとうございました。皆さまにお会いして、和柄の手作り作品をご覧いただけてとても嬉しかったです。またお会いできるのを楽しみにしています！",
-    "images": [
-      "Images/news/bonsai-event-2026-1.jpg",
-      "Images/news/bonsai-event-2026-5.jpg",
-      "Images/news/bonsai-event-2026-4.jpg",
-      "Images/news/bonsai-event-2026-2.jpg",
-      "Images/news/bonsai-event-2026-3.jpg"
-    ],
-    "video": "Images/news/bonsai-event-2026.mp4",
-    "poster": "Images/news/bonsai-event-2026-poster.jpg"
+{
+  "id": "original-labels-2026",
+  "date": "2026-12-15",
+  "label": "New Arrival",
+  "title_en": "New Original Labels Have Arrived!",
+  "title_ja": "オリジナルタグが届きました！",
+  "body_en": "Our new original woven labels have arrived! Featuring beautiful colours and our Nuimonya by eMiy’s branding, these labels will add a special touch to our handmade creations.",
+  "body_ja": "ぬいもん屋のオリジナル織りタグが新しく届きました！色とりどりのタグが、これからのハンドメイド作品を彩ります。",
+   "images": ["images/Japaneselabel.png"]
   }
 ];
