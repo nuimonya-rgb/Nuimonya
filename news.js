@@ -27,6 +27,6 @@ const news = [
   "title_ja": "オリジナルタグが届きました！",
   "body_en": "Our new original woven labels have arrived! Featuring beautiful colours and our Nuimonya by eMiy’s branding, these labels will add a special touch to our handmade creations.",
   "body_ja": "ぬいもん屋のオリジナル織りタグが新しく届きました！色とりどりのタグが、これからのハンドメイド作品を彩ります。",
-   "images": ["images/Japaneselabel.png"]
+   "images": ["Images/Japaneselabel.png"]
   }
 ];
