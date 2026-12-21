@@ -261,4 +261,10 @@
       <image:loc>https://nuimonya.com/Images/IMG_6491.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://nuimonya.com/items/p53/</loc>
+    <image:image>
+      <image:loc>https://nuimonya.com/Images/p53-main.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
