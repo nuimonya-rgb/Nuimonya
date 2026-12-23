@@ -29,7 +29,7 @@ const products = [
     "salePrice": 50,
     "category": "Clothing",
     "images": [
-      "Images/jinbei-top.webp",
+      "Images/p36-jinbei-top-japanese.png",
       "Images/jinbei-front.jpg",
       "Images/jinbei-collar.webp"
     ],
