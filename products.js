@@ -6,7 +6,7 @@ const products = [
     "sold": true,
     "category": "Clothing",
     "images": [
-      "Images/floral-apron.webp"
+      "Images/p19-floral-apron-japanese.png"
     ],
     "description": "Blue floral apron with a Japanese bonsai print pocket. 90% cotton, 10% elastane.",
     "size": "Length 90 cm"
