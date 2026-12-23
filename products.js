@@ -607,6 +607,7 @@ const products = [
     "id": "p45",
     "name": "Light Pink Japanese Chrysanthemum Tote Bag",
     "price": 40,
+    "sold": true,
     "salePrice": 35,
     "category": "Bags",
     "images": ["Images/IMG_6409.webp", "Images/ChatGPT Image Oct 8, 2026, 02_30_55 PM.webp", "Images/ChatGPT Image Oct 8, 2026, 02_30_48 PM.webp"],
