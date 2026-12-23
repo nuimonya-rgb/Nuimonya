@@ -6,7 +6,7 @@
   <url>
     <loc>https://nuimonya.com/items/p19/</loc>
     <image:image>
-      <image:loc>https://nuimonya.com/Images/floral-apron.webp</image:loc>
+      <image:loc>https://nuimonya.com/Images/p19-floral-apron-japanese.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -18,13 +18,13 @@
   <url>
     <loc>https://nuimonya.com/items/p36/</loc>
     <image:image>
-      <image:loc>https://nuimonya.com/Images/jinbei-top.webp</image:loc>
+      <image:loc>https://nuimonya.com/Images/p36-jinbei-top-japanese.png</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://nuimonya.com/items/p37/</loc>
     <image:image>
-      <image:loc>https://nuimonya.com/Images/3way-7.webp</image:loc>
+      <image:loc>https://nuimonya.com/Images/p37-3way-pebble-sling-bag-japanese.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -259,6 +259,12 @@
     <loc>https://nuimonya.com/items/p52/</loc>
     <image:image>
       <image:loc>https://nuimonya.com/Images/IMG_6491.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nuimonya.com/items/p53/</loc>
+    <image:image>
+      <image:loc>https://nuimonya.com/Images/p53-main.jpg</image:loc>
     </image:image>
   </url>
 </urlset>

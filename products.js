@@ -6,7 +6,7 @@ const products = [
     "sold": true,
     "category": "Clothing",
     "images": [
-      "Images/floral-apron.webp"
+      "Images/p19-floral-apron-japanese.png"
     ],
     "description": "Blue floral apron with a Japanese bonsai print pocket. 90% cotton, 10% elastane.",
     "size": "Length 90 cm"
@@ -29,7 +29,7 @@ const products = [
     "salePrice": 50,
     "category": "Clothing",
     "images": [
-      "Images/jinbei-top.webp",
+      "Images/p36-jinbei-top-japanese.png",
       "Images/jinbei-front.jpg",
       "Images/jinbei-collar.webp"
     ],
@@ -43,7 +43,7 @@ const products = [
     "salePrice": 55,
     "category": "Bags",
     "images": [
-      "Images/3way-7.webp",
+      "Images/p37-3way-pebble-sling-bag-japanese.png",
       "Images/3way-8.webp",
       "Images/3way-9.webp",
       "Images/3way-10.webp",
@@ -58,7 +58,7 @@ const products = [
     "size": "Strap length 127 cm",
     "sizeGuide": {"wearImage": "Images/size/wear-p37.webp", "wearCaption": "Backpack · Shoulder bag · Crossbody", "kind": "3-Way Bag", "style": "crossbody", "shape": "square", "width": 17.8, "height": 22.9, "depth": 6.4, "depthBase": true, "strap": 127},
     "variants": [
-      {"name": "Hydrangea", "image": "Images/3way-7.webp", "images": ["Images/3way-7.webp", "Images/3way-8.webp", "Images/3way-9.webp", "Images/3way-10.webp"]},
+      {"name": "Hydrangea", "image": "Images/p37-3way-pebble-sling-bag-japanese.png", "images": ["Images/p37-3way-pebble-sling-bag-japanese.png", "Images/3way-8.webp", "Images/3way-9.webp", "Images/3way-10.webp"]},
       {"name": "Floral Check", "image": "Images/3way-11.webp", "images": ["Images/3way-11.webp", "Images/3way-12.webp", "Images/3way-13.webp", "Images/3way-14.webp", "Images/3way-15.webp"]}
     ]
   },
@@ -607,6 +607,7 @@ const products = [
     "id": "p45",
     "name": "Light Pink Japanese Chrysanthemum Tote Bag",
     "price": 40,
+    "sold": true,
     "salePrice": 35,
     "category": "Bags",
     "images": ["Images/IMG_6409.webp", "Images/ChatGPT Image Oct 8, 2026, 02_30_55 PM.webp", "Images/ChatGPT Image Oct 8, 2026, 02_30_48 PM.webp"],
