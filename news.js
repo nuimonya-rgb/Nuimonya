@@ -1,5 +1,15 @@
 const news = [
   {
+    "id": "winter-soldes-2027",
+    "date": "2026-12-24",
+    "label": "Soldes d'hiver · January 6 – February 2, 2027",
+    "title_en": "❄️ Winter Sale (Soldes d'hiver) at Nuimonya!",
+    "title_ja": "❄️ 冬のソルドのお知らせ",
+    "body_en": "Enjoy special prices on selected handmade bags, pouches and clothing.<br><br><b>From Wednesday, January 6, 2027 at 8:00 to Tuesday, February 2, 2027 (French time)</b><br><br>The sale prices apply only to selected pieces already in stock, while stocks last. Outlet items, new items and custom orders are not included. Please contact me to confirm availability before payment.",
+    "body_ja": "対象のバッグ・ポーチ・お洋服を特別価格でご案内します。<br><br><b>2027年1月6日（水）8:00 〜 2月2日（火）（フランス時間）</b><br><br>ソルド価格は、対象商品の在庫がある分のみとなります。Outlet・新商品・オーダーメイドは対象外です。お支払いの前に、在庫の確認のご連絡をお願いいたします。",
+    "images": []
+  },
+  {
     "id": "christmas-sale-2026",
     "date": "2026-10-31",
     "label": "Christmas Sale · November 6 – December 6, 2026",
