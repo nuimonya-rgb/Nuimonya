@@ -188,16 +188,16 @@ const products = [
     "price": 18,
     "category": "Others",
     "images": [
-      "Images/04-15.webp",
-      "Images/04-16.webp"
+      "Images/04-16.webp",
+      "Images/04-15.webp"
     ],
     "description": "A practical pouch for carrying dog waste bags, with an additional holder for attaching a used waste bag. Handy for dog walks and everyday outings. Floral fabric case with holder.",
     "howto": {"image": "Images/size/howto-p04.webp", "alt": "A man walking his pug with the waste bag pouch on his tote bag, the steps for using it, and the pouch, reel and pink holder", "points": ["Pull out the retractable reel to bring the pouch close to the poop, so you don't have to bend down.", "Take a bag out of the mini pouch with one hand.", "Pick up the poop, tie the bag and push it into the pink holder.", "The holder keeps the tied bag in place, so it's cleaner to carry.", "Included: the mini pouch, the retractable reel and the holder."]},
     "size": "Width 12 cm · Height 7 cm · Depth 5 cm",
     "sizeGuide": {"width": 12, "height": 7, "depth": 5},
     "variants": [
-      {"name": "Purple Floral", "image": "Images/04-15.webp"},
-      {"name": "Black Floral", "image": "Images/04-16.webp"}
+      {"name": "Black Floral", "image": "Images/04-16.webp"},
+      {"name": "Purple Floral", "image": "Images/04-15.webp"}
     ]
   },
   {
