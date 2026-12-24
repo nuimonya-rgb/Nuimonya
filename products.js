@@ -118,7 +118,9 @@ const products = [
     "salePrice": 50,
     "category": "Bags",
     "images": [
-      "Images/added-bag-8.webp"
+      "Images/added-bag-8.webp",
+      "Images/p41-mint-closeup.webp",
+      "Images/p41-mint-worn.webp"
     ],
     "description": "Mint Japanese geometric fabric with a front zip pocket and grey shoulder strap.",
     "size": "Width 18 cm · Height 32.5 cm · Depth 8 cm",
