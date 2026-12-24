@@ -43,7 +43,7 @@ const products = [
     "salePrice": 55,
     "category": "Bags",
     "images": [
-      "Images/p37-3way-pebble-sling-bag-japanese.png",
+      "Images/p37-3way-pebble-sling-bag-japanese.webp",
       "Images/3way-8.webp",
       "Images/3way-9.webp",
       "Images/3way-10.webp",
@@ -58,7 +58,7 @@ const products = [
     "size": "Strap length 127 cm",
     "sizeGuide": {"wearImage": "Images/size/wear-p37.webp", "wearCaption": "Backpack · Shoulder bag · Crossbody", "kind": "3-Way Bag", "style": "crossbody", "shape": "square", "width": 17.8, "height": 22.9, "depth": 6.4, "depthBase": true, "strap": 127},
     "variants": [
-      {"name": "Hydrangea", "image": "Images/p37-3way-pebble-sling-bag-japanese.png", "images": ["Images/p37-3way-pebble-sling-bag-japanese.png", "Images/3way-8.webp", "Images/3way-9.webp", "Images/3way-10.webp"]},
+      {"name": "Hydrangea", "image": "Images/p37-3way-pebble-sling-bag-japanese.webp", "images": ["Images/p37-3way-pebble-sling-bag-japanese.webp", "Images/3way-8.webp", "Images/3way-9.webp", "Images/3way-10.webp"]},
       {"name": "Floral Check", "image": "Images/3way-11.webp", "images": ["Images/3way-11.webp", "Images/3way-12.webp", "Images/3way-13.webp", "Images/3way-14.webp", "Images/3way-15.webp"]}
     ]
   },
