@@ -529,15 +529,15 @@ const products = [
     "price": 10,
     "category": "Outlet",
     "images": [
-      "Images/IMG_6495.webp",
-      "Images/IMG_6459.webp"
+      "Images/IMG_6459.webp",
+      "Images/IMG_6495.webp"
     ],
     "description": "Blue checks and green geometric variations. Choose your pattern.",
     "size": "Width 24 cm · Height 24 cm · Depth 13 cm",
     "sizeGuide": {"width": 24, "height": 24, "depth": 13},
     "variants": [
-      {"name": "Blue Check", "image": "Images/IMG_6495.webp"},
-      {"name": "Green Diamond", "image": "Images/IMG_6459.webp"}
+      {"name": "Green Diamond", "image": "Images/IMG_6459.webp"},
+      {"name": "Blue Check", "image": "Images/IMG_6495.webp"}
     ]
   },
   {
@@ -638,13 +638,13 @@ const products = [
     "price": 45,
     "salePrice": 35,
     "category": "Bags",
-    "images": ["Images/beauty_1764930926064.webp", "Images/beauty_1764931461165.webp", "Images/beauty_1764789523711.webp", "Images/beauty_1764789570866 (1).webp", "Images/beauty_1764789587234.webp"],
+    "images": ["Images/beauty_1764789523711.webp", "Images/beauty_1764789570866 (1).webp", "Images/beauty_1764789587234.webp", "Images/beauty_1764930926064.webp", "Images/beauty_1764931461165.webp"],
     "description": "Rounded one-shoulder bag in Japanese floral fabric. Choose your pattern.",
     "size": "Width 30 cm · Height 32 cm · Depth 7 cm · Handle length 42 cm",
     "sizeGuide": {"width": 30, "height": 32, "depth": 7, "extra": ["Handle length 42 cm"]},
     "variants": [
-      {"name": "Silver with Purple Floral", "image": "Images/beauty_1764930926064.webp", "images": ["Images/beauty_1764930926064.webp", "Images/beauty_1764931461165.webp"]},
-      {"name": "Emerald Green with Floral", "image": "Images/beauty_1764789523711.webp", "images": ["Images/beauty_1764789523711.webp", "Images/beauty_1764789570866 (1).webp", "Images/beauty_1764789587234.webp"]}
+      {"name": "Emerald Green with Floral", "image": "Images/beauty_1764789523711.webp", "images": ["Images/beauty_1764789523711.webp", "Images/beauty_1764789570866 (1).webp", "Images/beauty_1764789587234.webp"]},
+      {"name": "Silver with Purple Floral", "image": "Images/beauty_1764930926064.webp", "images": ["Images/beauty_1764930926064.webp", "Images/beauty_1764931461165.webp"]}
     ]
   },
   {
