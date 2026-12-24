@@ -482,6 +482,7 @@ const products = [
   {
     "id": "p23",
     "name": "Mini Zabuton",
+    "cover": "Images/23-oct3-35.webp",
     "price": 10,
     "category": "Others",
     "images": [
