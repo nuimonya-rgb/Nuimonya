@@ -727,9 +727,10 @@ const products = [
     "category": "Bags",
     "images": [
       "Images/p54-main.webp",
-      "Images/p54-real.webp"
+      "Images/p54-real.webp",
+      "Images/p54-back.webp"
     ],
-    "description": "A natural, slightly antique-style tote in ecru linen with delicate lace, a pale blue print and brown leather handles. Finished with a wooden button and brown cord.",
+    "description": "A natural, slightly antique-style tote in ecru linen with delicate lace, a pale blue print and brown leather handles. Finished with a wooden button and brown cord, with a large lace motif on the back.",
     "size": "Width 26 cm · Height 30 cm · Leather handle 41 cm",
     "sizeGuide": {
       "width": 26,
