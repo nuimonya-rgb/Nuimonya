@@ -273,4 +273,11 @@
       <image:loc>https://nuimonya.com/Images/p54-main.webp</image:loc>
     </image:image>
   </url>
+
+  <url>
+    <loc>https://nuimonya.com/items/p55/</loc>
+    <image:image>
+      <image:loc>https://nuimonya.com/Images/p55-main.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>

@@ -738,6 +738,26 @@ const products = [
         "Leather handle 41 cm"
       ]
     }
+  },
+  {
+    "id": "p55",
+    "name": "Violet Blossom 2-Way Bag",
+    "price": 18,
+    "category": "Others",
+    "images": [
+      "Images/p55-main.webp",
+      "Images/p55-real.webp",
+      "Images/p55-set.webp"
+    ],
+    "description": "A small rounded bag in purple floral fabric with a buttoned handle. Carry it by hand, or undo the button, slip the handle through your belt and fasten it again to wear it as a hip bag. Comes with a small sewing set: a fabric-covered tape measure, a matching pincushion, pins, buttons and thread.",
+    "size": "Width 15 cm · Height 15 cm · Handle 23 cm",
+    "sizeGuide": {
+      "width": 15,
+      "height": 15,
+      "extra": [
+        "Handle 23 cm"
+      ]
+    }
   }
 ];
 
