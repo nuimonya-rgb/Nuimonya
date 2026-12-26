@@ -719,6 +719,25 @@ const products = [
       "height": 21,
       "extra": ["Leather handle 24.5 cm"]
     }
+  },
+  {
+    "id": "p54",
+    "name": "Lace Garden Tote",
+    "price": 35,
+    "category": "Bags",
+    "images": [
+      "Images/p54-main.webp",
+      "Images/p54-real.webp"
+    ],
+    "description": "A natural, slightly antique-style tote in ecru linen with delicate lace, a pale blue print and brown leather handles. Finished with a wooden button and brown cord.",
+    "size": "Width 26 cm · Height 30 cm · Leather handle 41 cm",
+    "sizeGuide": {
+      "width": 26,
+      "height": 30,
+      "extra": [
+        "Leather handle 41 cm"
+      ]
+    }
   }
 ];
 
