@@ -105,7 +105,7 @@ const products = [
     "category": "Bags",
     "images": [
       "Images/added-bag-5.webp",
-      "Images/p40-navy-real.webp"
+      "Images/p40-navy-detail.webp"
     ],
     "description": "Navy Japanese geometric fabric with a front zip pocket and cream shoulder strap.",
     "size": "Width 18 cm · Height 32.5 cm · Depth 8 cm",
@@ -287,7 +287,8 @@ const products = [
     "category": "Outlet",
     "images": [
       "Images/10-36.webp",
-      "Images/p10-real.webp"
+      "Images/p10-top.webp",
+      "Images/p10-front.webp"
     ],
     "description": "Red and cream patchwork with lace.",
     "size": ""
@@ -656,12 +657,12 @@ const products = [
     "name": "Mini Leather Boot Necklace",
     "price": 7,
     "category": "Outlet",
-    "images": ["Images/IMG_6475 (1).webp", "Images/p48-real.webp"],
+    "images": ["Images/IMG_6475 (1).webp", "Images/p48-dark-brown.webp", "Images/p48-tan.webp"],
     "description": "Necklace with a handmade mini leather boot.",
     "size": "",
     "variants": [
-      {"name": "Dark Brown", "image": "Images/IMG_6475 (1).webp", "images": ["Images/IMG_6475 (1).webp", "Images/p48-real.webp"]},
-      {"name": "Tan", "image": "Images/IMG_6475 (1).webp", "images": ["Images/IMG_6475 (1).webp", "Images/p48-real.webp"]}
+      {"name": "Dark Brown", "image": "Images/IMG_6475 (1).webp", "images": ["Images/IMG_6475 (1).webp", "Images/p48-dark-brown.webp"]},
+      {"name": "Tan", "image": "Images/p48-tan.webp", "images": ["Images/p48-tan.webp", "Images/IMG_6475 (1).webp"]}
     ]
   },
   {
@@ -682,7 +683,7 @@ const products = [
     "category": "Outlet",
     "images": [
       "Images/IMG_6460.webp",
-      "Images/p51-real.webp"
+      "Images/p51-window.webp"
     ],
     "description": "Tartan handbag with a faux fur trim and leather handles.",
     "size": "Width 33 cm · Height 20 cm · Depth 10 cm · Leather handle length 32 cm",
