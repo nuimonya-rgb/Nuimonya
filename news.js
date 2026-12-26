@@ -1,5 +1,16 @@
 const news = [
   {
+    "id": "new-year-2027",
+    "date": "2027-01-01",
+    "from": "2027-01-01T00:00",
+    "label": "🎍 Happy New Year 2027 · Bonne année",
+    "title_en": "🎍 Happy New Year from Nuimonya!",
+    "title_ja": "🎍 新年のご挨拶",
+    "body_en": "Happy New Year!<br><br>Thank you so much for visiting Nuimonya over the past year.<br><br>Last year, taking part in events led to the launch of this website. I am so happy to have a place where many people can discover my work.<br><br>This April, I plan to exhibit at an event again. It would be a real pleasure to meet you in person there.<br><br>This year too, I will keep making each piece with all my heart, treasuring traditional Japanese patterns and materials.<br><br>May the year ahead be a wonderful one, full of smiles.<br><br>Thank you for your continued support of Nuimonya!",
+    "body_ja": "あけましておめでとうございます。<br><br>旧年中は、ぬいもん屋をご覧いただき、誠にありがとうございました。<br><br>昨年はイベントへの出展をきっかけに、ウェブサイトを立ち上げることができました。たくさんの方に作品をご覧いただける場ができたことを、とても嬉しく思っています。<br><br>今年も4月にイベントへの出展を予定しております。また皆さまと直接お会いできる機会がありましたら、心より嬉しく思います。<br><br>本年も、日本の伝統的な和柄や素材を大切にしながら、ひとつひとつ心を込めて作品を制作してまいります。<br><br>皆さまにとって、笑顔あふれる素敵な一年となりますように。<br><br>本年もぬいもん屋をどうぞよろしくお願いいたします。",
+    "images": []
+  },
+  {
     "id": "winter-soldes-2027",
     "date": "2026-12-24",
     "label": "Soldes d'hiver · January 6 – February 2, 2027",
