@@ -229,7 +229,15 @@ const products = [
       "Images/06-20.webp"
     ],
     "description": "Red checks with a yellow opening.",
-    "size": ""
+    "size": "Width 20 cm · Height 18 cm · Depth 4 cm · Leather handle 17 cm",
+    "sizeGuide": {
+      "width": 20,
+      "height": 18,
+      "depth": 4,
+      "extra": [
+        "Leather handle 17 cm"
+      ]
+    }
   },
   {
     "id": "p07",
@@ -241,7 +249,12 @@ const products = [
       "Images/07-22.webp"
     ],
     "description": "Yellow floral fabric, striped lining and drawstring opening.",
-    "size": ""
+    "size": "Width 7 cm · Depth 7 cm · Height 18 cm",
+    "sizeGuide": {
+      "width": 7,
+      "height": 18,
+      "depth": 7
+    }
   },
   {
     "id": "p08",
@@ -295,7 +308,12 @@ const products = [
       "Images/p10-front.webp"
     ],
     "description": "Red and cream patchwork with lace.",
-    "size": ""
+    "size": "Width 10 cm · Height 14 cm · Depth 5 cm",
+    "sizeGuide": {
+      "width": 10,
+      "height": 14,
+      "depth": 5
+    }
   },
   {
     "id": "p11",
