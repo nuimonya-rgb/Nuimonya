@@ -248,3 +248,9 @@
 .howto .hu{display:block;flex:1;min-width:0;font-size:12px;color:#8a3b48;text-decoration:underline;overflow-wrap:anywhere}
 @media(max-width:600px){.howto .hlink .hq{display:none}}
 footer{flex-wrap:wrap}.copyright{flex:0 0 100%;text-align:center;line-height:1.6}
+/* 紹介文の「日本語 / Français」（押すと開く） */
+.langs{margin:10px 0}
+.langs summary{display:inline-block;padding:6px 14px;font-size:13px;letter-spacing:.06em;cursor:pointer;list-style:none;border-bottom:1px solid #b9ae9c}
+.langs summary::-webkit-details-marker{display:none}
+.langs summary::after{content:" ▾"}
+.langs[open] summary::after{content:" ▴"}
