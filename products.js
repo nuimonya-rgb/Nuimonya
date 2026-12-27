@@ -681,7 +681,16 @@ const products = [
     "category": "Outlet",
     "images": ["Images/IMG_6475 (1).webp", "Images/p48-dark-brown.webp", "Images/p48-tan.webp"],
     "description": "Necklace with a handmade mini leather boot.",
-    "size": "",
+    "size": "Width 6.5 cm · Height 10 cm · Cord 46 cm (folded in half)",
+    "sizeGuide": {
+      "width": 6.5,
+      "height": 10,
+      "cord": 46,
+      "style": "necklace",
+      "extra": [
+        "Cord 46 cm (folded in half)"
+      ]
+    },
     "variants": [
       {"name": "Dark Brown", "image": "Images/IMG_6475 (1).webp", "images": ["Images/IMG_6475 (1).webp", "Images/p48-dark-brown.webp"]},
       {"name": "Tan", "image": "Images/p48-tan.webp", "images": ["Images/p48-tan.webp", "Images/IMG_6475 (1).webp"]}

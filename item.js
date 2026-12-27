@@ -6,7 +6,7 @@
    style:"crossbody" … 斜めがけで腰の位置に描く（かけ方を確認済みの商品だけ）
    それ以外          … 身につけた位置は描かず、人の横に同じ縮尺で並べる */
 function sizeGuideSVG(g){
-  const cross=g.style==="crossbody",S=4,cx=cross?170:95,top=12,Y=cm=>top+cm*S;           // 頭のてっぺんから cm 下の位置
+  const neck=g.style==="necklace",cross=neck||g.style==="crossbody",S=4,cx=cross?170:95,top=12,Y=cm=>top+cm*S;           // 頭のてっぺんから cm 下の位置
   const bw=g.width*S,bh=g.height*S;
   const bx=cross?cx+18-g.width*S/2:cx+27*S;                          // 斜めがけ：体の前／それ以外：人の右横
   const moon=g.shape==="crescent",drop=g.shape==="teardrop";             // 形：三日月（ボディクロス）／しずく（スリング）／角丸の四角
@@ -21,6 +21,21 @@ function sizeGuideSVG(g){
    <path d="M${cx-16.5*S} ${Y(36)} Q${cx-15*S} ${Y(50)} ${cx-13.5*S} ${Y(60)} Q${cx-17.5*S} ${Y(72)} ${cx-17*S} ${Y(90)}"/>
    <path d="M${cx+16.5*S} ${Y(36)} Q${cx+15*S} ${Y(50)} ${cx+13.5*S} ${Y(60)} Q${cx+17.5*S} ${Y(72)} ${cx+17*S} ${Y(90)}"/>
    <path d="M${cx-17*S} ${Y(90)} Q${cx} ${Y(92)} ${cx+17*S} ${Y(90)}" stroke-dasharray="2 4"/>`;
+  if(neck){                                                            // ネックレス：首にかけた位置に描く（紐は半分に折った長さ g.cord）
+    const y0=Y(26+g.cord-16),x=cx-bw*.42,L=bh*.22,ty=y0+L,P=(a,b)=>`${(x+bw*a).toFixed(1)} ${(ty+(bh-L)*b).toFixed(1)}`;      // 紐の下端＝ブーツの輪の上
+    const boot=`M${P(.04,0)} L${P(.62,0)} L${P(.64,.5)} Q${P(.98,.52)} ${P(1,.8)} L${P(1,1)} L${P(0,1)} Z`;
+    const ax=cx+29*S,W=ax+130,H=Y(99),my=(Y(26)+y0)/2,mx=cx+2.75*S;
+    return `<svg class="sgsvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Necklace shown worn on a 165 cm tall person: boot ${f(g.width)} by ${f(g.height)} cm, cord ${f(g.cord)} cm folded in half"><g class="sgbody">${body}</g>
+   <path class="sgstrap" style="stroke-width:1.8" d="M${cx-5.5*S} ${Y(25.5)} L${cx} ${y0+L*.35} L${cx+5.5*S} ${Y(25.5)}"/>
+   <path class="sgbag" style="stroke-width:1.8" d="M${cx-3.5} ${ty+2} V${y0+4} Q${cx-3.5} ${y0} ${cx} ${y0} Q${cx+3.5} ${y0} ${cx+3.5} ${y0+4} V${ty+2}"/>
+   <path class="sgbag" d="${boot}"/><path class="sgstrap" style="stroke-width:1.4" d="M${P(0,.88)} L${P(1,.88)} M${P(.42,.14)} L${P(.64,.2)} M${P(.42,.3)} L${P(.64,.36)}"/>
+   <path class="sglead" d="M${mx} ${my} H${ax-4} M${cx+4} ${y0} H${ax+6} M${x+bw} ${y0+bh} H${ax+6}"/>
+   <text x="${ax+2}" y="${my-3}">Cord</text><text class="sgnum" x="${ax+2}" y="${my+14}">${f(g.cord)} cm</text><text x="${ax+2}" y="${my+30}">folded in half</text>
+   <path class="sgdim" d="M${ax} ${y0} V${y0+bh} M${ax-5} ${y0+6} L${ax} ${y0} L${ax+5} ${y0+6} M${ax-5} ${y0+bh-6} L${ax} ${y0+bh} L${ax+5} ${y0+bh-6}"/>
+   <text x="${ax+12}" y="${y0+bh/2-4}">Height</text><text class="sgnum" x="${ax+12}" y="${y0+bh/2+13}">${f(g.height)} cm</text>
+   <path class="sgdim" d="M${x} ${y0+bh+11} H${x+bw} M${x+5} ${y0+bh+7} L${x} ${y0+bh+11} L${x+5} ${y0+bh+15} M${x+bw-5} ${y0+bh+7} L${x+bw} ${y0+bh+11} L${x+bw-5} ${y0+bh+15}"/>
+   <text class="sgnum" x="${x+bw/2}" y="${y0+bh+30}" text-anchor="middle">${f(g.width)} cm</text><text x="${x+bw/2}" y="${y0+bh+44}" text-anchor="middle">Width</text></svg>`;
+  }
   const shapeD=moon?`M${bx} ${by} C${bx+bw*.3} ${by+bh*.55} ${bx+bw*.7} ${by+bh*.55} ${bx+bw} ${by} C${bx+bw*.85} ${by+bh*1.33} ${bx+bw*.15} ${by+bh*1.33} ${bx} ${by} Z`
     :drop?`M${bx+bw*.5} ${by} C${bx+bw*.2} ${by+bh*.3} ${bx} ${by+bh*.6} ${bx} ${by+bh*.8} Q${bx} ${by+bh} ${bx+bw*.5} ${by+bh} Q${bx+bw} ${by+bh} ${bx+bw} ${by+bh*.8} C${bx+bw} ${by+bh*.6} ${bx+bw*.8} ${by+bh*.3} ${bx+bw*.5} ${by} Z`
     :`M${bx} ${by+bh} L${bx} ${by+r} Q${bx} ${by} ${bx+r} ${by} L${bx+bw-r} ${by} Q${bx+bw} ${by} ${bx+bw} ${by+r} L${bx+bw} ${by+bh-r*.6} Q${bx+bw} ${by+bh} ${bx+bw-r*.6} ${by+bh} L${bx+r*.6} ${by+bh} Q${bx} ${by+bh} ${bx} ${by+bh-r*.6} Z`;
@@ -136,7 +151,7 @@ const box=document.getElementById("item");
 if(!p){box.innerHTML='<p class="itemmissing">This item is no longer available. <a href="/#collection">Back to the collection</a></p>';return}
 const abs=f=>f.startsWith("data:")||f.startsWith("/")||f.startsWith("http")?f:"/"+f;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const sgHTML=g=>g?`<section class="sizeguide"><p class="cap">SIZE GUIDE</p>${sizeGuideSVG(g)}<ul class="sglist">${[["Width",g.width],["Height",g.height],["Depth"+(g.depthBase?" (base)":""),g.depth],["Strap",g.strap],["Handle",g.handle]].filter(x=>x[1]!=null).map(x=>`<li>${x[0]} <b>${esc(x[1])} cm</b></li>`).join("")}${(g.extra||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="sgnote">Approximate sizes. Drawn to scale next to a 165 cm tall person${g.style==="crossbody"?"":" (not shown as worn)"}.</p></section>`:"";   // サイズ比較（柄ごとにサイズが違う商品は柄の sizeGuide を使う）
+const sgHTML=g=>g?`<section class="sizeguide"><p class="cap">SIZE GUIDE</p>${sizeGuideSVG(g)}<ul class="sglist">${[["Width",g.width],["Height",g.height],["Depth"+(g.depthBase?" (base)":""),g.depth],["Strap",g.strap],["Handle",g.handle]].filter(x=>x[1]!=null).map(x=>`<li>${x[0]} <b>${esc(x[1])} cm</b></li>`).join("")}${(g.extra||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="sgnote">Approximate sizes. Drawn to scale next to a 165 cm tall person${["crossbody","necklace"].includes(g.style)?"":" (not shown as worn)"}.</p></section>`:"";   // サイズ比較（柄ごとにサイズが違う商品は柄の sizeGuide を使う）
 const CAT={Bags:"Bags",Pouches:"Pouches",Clothing:"Clothing",Others:"Others",Outlet:"Outlet"};
 let strapSel=null,vi=Math.min(Math.max(+new URLSearchParams(location.search).get("v")||0,0),(p.variants?.length||1)-1),k=0;
 const photos=()=>list(p,vi).map(abs);
