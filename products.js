@@ -213,7 +213,11 @@ const products = [
       "Images/05-18.jpg"
     ],
     "description": "Leather cord detail.",
-    "size": ""
+    "size": "Width 12 cm · Height 12 cm",
+    "sizeGuide": {
+      "width": 12,
+      "height": 12
+    }
   },
   {
     "id": "p06",
