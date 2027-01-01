@@ -45,7 +45,7 @@ const news = [
     "date": "2026-10-14",
     "label": "Event report · October 10–11, 2026",
     "title_en": "Thank You for Visiting Us at the Bonsai Event!",
-    "title_ja": "盆栽イベントにお越しいいただきありがとうございました！",
+    "title_ja": "盆栽イベントにお越しいただきありがとうございました！",
     "body_en": "Thank you so much to everyone who visited the Nuimonya stand at the bonsai event on October 10 and 11, 2026, and to everyone who chose one of our handmade pieces. It was a joy to meet you and to share our Japanese fabric creations. We hope to see you again soon!",
     "body_ja": "2026年10月10日・11日の盆栽イベントで、ぬいもん屋のブースにお越しいただいた皆さま、お買い上げいただいた皆さま、本当にありがとうございました。皆さまにお会いして、和柄の手作り作品をご覧いただけてとても嬉しかったです。またお会いできるのを楽しみにしています！",
     "images": [
